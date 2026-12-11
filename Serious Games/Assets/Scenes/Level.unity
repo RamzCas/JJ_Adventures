@@ -12976,15 +12976,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3247993972698955205, guid: 2d894f0b1e1f3734e9215a9fd29f76a9, type: 3}
       propertyPath: m_Radius
-      value: 0.46323135
+      value: 0.434
       objectReference: {fileID: 0}
     - target: {fileID: 3247993972698955205, guid: 2d894f0b1e1f3734e9215a9fd29f76a9, type: 3}
       propertyPath: m_Offset.x
-      value: -0.0039769514
+      value: -0.0050789127
       objectReference: {fileID: 0}
     - target: {fileID: 3247993972698955205, guid: 2d894f0b1e1f3734e9215a9fd29f76a9, type: 3}
       propertyPath: m_Offset.y
-      value: -0.0039393376
+      value: -0.014965333
       objectReference: {fileID: 0}
     - target: {fileID: 3255549651568375905, guid: 2d894f0b1e1f3734e9215a9fd29f76a9, type: 3}
       propertyPath: m_IsActive
@@ -21214,7 +21214,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.00029847026, y: -0.013055697}
+  m_Offset: {x: -0.00063188374, y: -0.012823351}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -21224,7 +21224,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.40254962, y: 0.47796544}
+  m_Size: {x: 0.40486732, y: 0.47843015}
   m_EdgeRadius: 0
 --- !u!1 &531035671
 GameObject:
@@ -45350,8 +45350,8 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.015043508, y: 0.03199235}
-  m_Radius: 0.36394933
+  m_Offset: {x: -0.015043508, y: 0.032435622}
+  m_Radius: 0.36350605
 --- !u!1 &1699109605
 GameObject:
   m_ObjectHideFlags: 0
@@ -49753,8 +49753,8 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0010220342, y: -0.017241873}
-  m_Radius: 0.20925556
+  m_Offset: {x: 0.010733265, y: -0.013804105}
+  m_Radius: 0.23235635
 --- !u!114 &1913694125
 MonoBehaviour:
   m_ObjectHideFlags: 0
