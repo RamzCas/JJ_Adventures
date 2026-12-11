@@ -12775,6 +12775,10 @@ PrefabInstance:
       value: NPC_Quest Giver_Sizwe
       objectReference: {fileID: 0}
     - target: {fileID: 1691180842873493910, guid: 2d894f0b1e1f3734e9215a9fd29f76a9, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1691180842873493910, guid: 2d894f0b1e1f3734e9215a9fd29f76a9, type: 3}
       propertyPath: m_TagString
       value: Finish
       objectReference: {fileID: 0}
@@ -31770,6 +31774,26 @@ PrefabInstance:
     - target: {fileID: 4675888346052152807, guid: 331364b21c78e9d458443573a5daa816, type: 3}
       propertyPath: m_TagString
       value: Finish
+      objectReference: {fileID: 0}
+    - target: {fileID: 5915529913827743137, guid: 331364b21c78e9d458443573a5daa816, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.5738192
+      objectReference: {fileID: 0}
+    - target: {fileID: 5915529913827743137, guid: 331364b21c78e9d458443573a5daa816, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.01264
+      objectReference: {fileID: 0}
+    - target: {fileID: 6162002739428182164, guid: 331364b21c78e9d458443573a5daa816, type: 3}
+      propertyPath: m_Radius
+      value: 0.69311583
+      objectReference: {fileID: 0}
+    - target: {fileID: 6162002739428182164, guid: 331364b21c78e9d458443573a5daa816, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.0516711
+      objectReference: {fileID: 0}
+    - target: {fileID: 6162002739428182164, guid: 331364b21c78e9d458443573a5daa816, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.084101506
       objectReference: {fileID: 0}
     - target: {fileID: 7809960265855123264, guid: 331364b21c78e9d458443573a5daa816, type: 3}
       propertyPath: m_Enabled
