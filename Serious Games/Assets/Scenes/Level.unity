@@ -15195,6 +15195,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PlayerContainer
       objectReference: {fileID: 0}
+    - target: {fileID: 4094319061910387600, guid: 42ccc94f67c532e4cbddff812ecc9ae1, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4201515422177091159, guid: 42ccc94f67c532e4cbddff812ecc9ae1, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -17345,7 +17349,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 27
+  m_SortingOrder: 28
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: ec25c68e590db6a4eb49273750a60af5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -34259,7 +34263,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 26
+  m_SortingOrder: 27
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: c98f4020fa5c3ea4db04345af0638555, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -42288,7 +42292,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 27
+  m_SortingOrder: 28
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: ec25c68e590db6a4eb49273750a60af5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -45583,7 +45587,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 8
+  m_SortingOrder: 26
   m_MaskInteraction: 0
   m_Sprite: {fileID: 661041895357136081, guid: caebbef6e16d2d44685ecdf4c4d16185, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -48031,7 +48035,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 25
+  m_SortingOrder: 26
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 57523907e8fa9de478273efc382bee45, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -48269,7 +48273,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -82.36718, w: 0}
+  m_margin: {x: -81.564224, y: 0, z: -82.36718, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -48556,7 +48560,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 26
+  m_SortingOrder: 27
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4038eac3d711449449bb192eaf307739, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
