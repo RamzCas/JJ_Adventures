@@ -25053,7 +25053,7 @@ GameObject:
   - component: {fileID: 736883832}
   - component: {fileID: 736883831}
   m_Layer: 5
-  m_Name: Canvas
+  m_Name: --To Do List--
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30117,7 +30117,7 @@ PrefabInstance:
       objectReference: {fileID: 1327952381}
     - target: {fileID: 3788182608331224218, guid: e92017218208f3c468bd5027d69b8d3e, type: 3}
       propertyPath: DialogLines.Array.size
-      value: 3
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 3788182608331224218, guid: e92017218208f3c468bd5027d69b8d3e, type: 3}
       propertyPath: 'DialogLines.Array.data[0]'
@@ -30129,11 +30129,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3788182608331224218, guid: e92017218208f3c468bd5027d69b8d3e, type: 3}
       propertyPath: 'DialogLines.Array.data[2]'
-      value: come see me at the park
+      value: for the final stamp
       objectReference: {fileID: 0}
     - target: {fileID: 3788182608331224218, guid: e92017218208f3c468bd5027d69b8d3e, type: 3}
       propertyPath: 'DialogLines.Array.data[3]'
-      value: there is a dictionary
+      value: for the final stamp
       objectReference: {fileID: 0}
     - target: {fileID: 3982576091290827823, guid: e92017218208f3c468bd5027d69b8d3e, type: 3}
       propertyPath: m_Layer
