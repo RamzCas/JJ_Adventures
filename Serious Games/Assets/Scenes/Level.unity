@@ -14393,7 +14393,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 327590663109832757, guid: 42ccc94f67c532e4cbddff812ecc9ae1, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 1620
+      value: 2614.3103
       objectReference: {fileID: 0}
     - target: {fileID: 327590663109832757, guid: 42ccc94f67c532e4cbddff812ecc9ae1, type: 3}
       propertyPath: m_SizeDelta.y
@@ -14401,11 +14401,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 327590663109832757, guid: 42ccc94f67c532e4cbddff812ecc9ae1, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 632.4484
+      value: 698.37946
       objectReference: {fileID: 0}
     - target: {fileID: 327590663109832757, guid: 42ccc94f67c532e4cbddff812ecc9ae1, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 33.541466
+      objectReference: {fileID: 0}
+    - target: {fileID: 327590663109832757, guid: 42ccc94f67c532e4cbddff812ecc9ae1, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 364670684176918074, guid: 42ccc94f67c532e4cbddff812ecc9ae1, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -14565,7 +14569,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 571790638568347102, guid: 42ccc94f67c532e4cbddff812ecc9ae1, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 623423880265733458, guid: 42ccc94f67c532e4cbddff812ecc9ae1, type: 3}
       propertyPath: m_text
@@ -15193,7 +15197,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4201515422177091159, guid: 42ccc94f67c532e4cbddff812ecc9ae1, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4304026240085203776, guid: 42ccc94f67c532e4cbddff812ecc9ae1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -22202,7 +22206,7 @@ GameObject:
   - component: {fileID: 609108165}
   - component: {fileID: 609108167}
   - component: {fileID: 609108166}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Dialog
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29419,7 +29423,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 26
+  m_SortingOrder: 27
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4038eac3d711449449bb192eaf307739, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -30554,6 +30558,10 @@ PrefabInstance:
       value: Trigger_Converstion (1) -- MoveToFInal
       objectReference: {fileID: 0}
     - target: {fileID: 427902658984084625, guid: e92017218208f3c468bd5027d69b8d3e, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 427902658984084625, guid: e92017218208f3c468bd5027d69b8d3e, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
@@ -30647,7 +30655,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3982576091290827823, guid: e92017218208f3c468bd5027d69b8d3e, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 3982576091290827823, guid: e92017218208f3c468bd5027d69b8d3e, type: 3}
       propertyPath: m_IsActive
@@ -34059,7 +34067,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 27
+  m_SortingOrder: 28
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: ec25c68e590db6a4eb49273750a60af5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -34427,7 +34435,7 @@ GameObject:
   - component: {fileID: 1109164650}
   - component: {fileID: 1109164649}
   - component: {fileID: 1109164648}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: 'Canvas '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36165,7 +36173,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1165071069}
   - component: {fileID: 1165071070}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: starter-Icon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40704,7 +40712,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 25
+  m_SortingOrder: 256
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 09b89e1f61860f741a8a12fcbe8b2be6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -40864,7 +40872,7 @@ GameObject:
   - component: {fileID: 1352138916}
   - component: {fileID: 1352138917}
   - component: {fileID: 1352138918}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42369,7 +42377,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1450686504}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Turn_Off_NPC
   m_TagString: Untagged
   m_Icon: {fileID: 0}
