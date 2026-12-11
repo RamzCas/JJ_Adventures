@@ -147,6 +147,8 @@ public class PlayerController : MonoBehaviour
               Debug.Log(hit.collider.gameObject.name);
            }*/
 
+        //int ignoreLayer = ~LayerMask.GetMask("Water");
+
         RaycastHit2D hit2D = Physics2D.Raycast(Player.position, Player.up, RayDistance);
         Debug.DrawRay(Player.position, Player.up * RayDistance, Color.yellow);
 
